@@ -1,0 +1,8 @@
+services:
+  devops-app:
+    build: .
+    image: ${DOCKERHUB_USERNAME:-local}/devops-app:latest
+    container_name: devops-app
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
